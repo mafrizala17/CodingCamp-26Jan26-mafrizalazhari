@@ -1,0 +1,75 @@
+/* Styling Logo */
+.logo-afrizal {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-image: url('https://picsum.photos/200');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Styling Link Navigasi */
+.nav-link {
+    text-decoration: none;
+    color: black;
+    padding: 5px 20px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: #E5E7EB; 
+}
+
+/* Lingkaran Lokasi (Profile) */
+.location-circle {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #1F2937; 
+    border-radius: 50%;
+    margin: 0 auto;
+    background-color: white;
+}
+
+/* Input Field Custom */
+.input-field {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #D1D5DB; 
+    border-radius: 0.25rem;
+    width: 100%;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #3B82F6; 
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Tombol Submit */
+.submit-btn {
+    width: 100%;
+    background-color: #E5E7EB;
+    border: 1px solid #9CA3AF;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #D1D5DB;
+}
+
+/* Kotak Hasil (Output Box) */
+.output-box {
+    border: 2px solid #1F2937;
+    padding: 1.5rem;
+    border-radius: 0.25rem;
+    background-color: white;
+    min-height: 250px;
+    font-family: monospace;
+    line-height: 1.8;
+}
